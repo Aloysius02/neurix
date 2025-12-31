@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="flex items-center gap-10">
           {socials.map((item, i)=>(
             <a key={i}>
-              <item.icon className="text-muted" size={30} />
+              <item.icon className="text-muted cursor-pointer hover:text-white duration-300" size={30} />
             </a>
           ))}
         </div>

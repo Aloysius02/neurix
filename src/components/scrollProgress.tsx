@@ -37,8 +37,8 @@ export default function ScrollProgress() {
       style={ {
         background: "conic-gradient( #f4b5b5 0% , transparent 0%)"
       }}
-      className="w-[60px] md:w-[100px] aspect-square fixed md:right-4 md:bottom-4 right-2 bottom-2 rounded-full z-50 progress-circle cursor-pointer">
-      <a href="#hero" className="absolute inset-1  md:inset-2 bg-background rounded-full flex justify-center items-center">
+      className="w-[60px] md:w-[70px] aspect-square fixed md:right-4 md:bottom-4 right-2 bottom-2 rounded-full z-50 progress-circle cursor-pointer">
+      <a href="#hero" className="absolute inset-1 bg-background rounded-full flex justify-center items-center">
         <ChevronRight size={30} className="rotate-[-90deg] shrink-0" />
       </a>
     </div>

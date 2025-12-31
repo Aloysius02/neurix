@@ -33,7 +33,7 @@ export default function Hero() {
           {/*image*/}
           <div className=" w-full relative">
             <div className="w-full max-w-5xl left-[50%] -translate-x-1/2 top-0 -translate-y-[150px] absolute opacity-[0.1]">
-              <img src="/images/aii.png" className="w-full object-cover h-full " />
+              <img src="/images/aii.png" className="w-full object-cover h-full " loading="lazy" />
           </div>
           <div className="w-full max-w-5xl mx-auto aspect-square absolute left-[50%]  -translate-x-1/2 rounded-full top-0 -translate-y-[200px] bg-gradient-to-b from-purple-400 to-slate-800 blur-[150px] opacity-[0.8] sm:opacity-[0.5]"></div>
 
@@ -46,7 +46,7 @@ export default function Hero() {
             {/**/}
             <div className="w-full h-[400px] md:h-[450px] lg:h-[550px] relative bg-background overflow-hidden rounded-b-2xl">
               <div className="absolute inset-0 bg-gradient-to-b from-purple-400 to-slate-800 blur-[250px] hidden"></div>
-              <img src="/images/hero-ai.jpg" className="w-full h-full md:h-[130%] relative object-cover" />
+              <img src="/images/hero-ai.jpg" className="w-full h-full md:h-[130%] relative object-cover" loading="lazy" />
 
             <div className="absolute left-[50%] -translate-x-1/2 bottom-[2rem] rounded-full md:w-[80%] w-[90%] bg-black/[0.7] p-4 flex gap-4 items-center pl-[2rem]">
               <Loader color="purple" />
