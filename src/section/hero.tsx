@@ -1,4 +1,3 @@
-//Unlock new possibilities through intelligent chats with Neurix
 import {
   Loader
 } from 'lucide-react';
@@ -8,14 +7,17 @@ import Circles from "@/components/circle"
 
 export default function Hero() {
   return (
-    <section className="w-[100vw] min-h-[100dvh]  bg-background text-foreground relative overflow-hidden">
+    <section id="hero" className="w-[100vw] min-h-[100dvh]  bg-background text-foreground relative overflow-hidden">
 
       <div className="max-width padding-x mx-auto pt-[13rem]">
         <div className="w-full h-full relative flex flex-col gap-10 items-center">
           <Circles className="md:top-[3rem] max-md:top-[-3rem]" />
           {/*heading*/}
           <div className="w-full flex justify-center items-center text-center flex-col gap-8 z-10 relative">
-            <h1 className="md:max-w-3xl lg:max-w-5xl text-center h1 capitalize">Unlock new possibilities through intelligent chats with <span className="text-decorate ">Neurix</span></h1>
+            <h1 className="md:max-w-3xl lg:max-w-5xl text-center h1 capitalize">Unlock new possibilities through intelligent chats with <span className="text-decorate relative z-10">
+              Neurix
+            </span>
+            </h1>
             <p className="sm:max-w-2xl lg:max-w-3xl text-muted px-4 desc">
               Unleash the power of AI with Neurix and elevate your productivity through Neurix, the open AI chat app.
             </p>

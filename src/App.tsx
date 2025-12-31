@@ -1,8 +1,14 @@
 import {
   NavBar,
   Hero,
-  Benefits
+  Benefits,
+  Collaboration,
+  Services,
+  Pricing,
+  CTA,
+  Footer
 } from "@/section"
+import ScrollProgress from "@/components/scrollProgress"
 
 export default function Home() {
   return (
@@ -10,8 +16,14 @@ export default function Home() {
       <NavBar />
       <Hero />
       <Benefits />
-      <div className="h-full absolute hidden lg:block right-10 top-0 w-[1px] border-r-[1px] borderColor"></div>
-      <div className="hidden h-full absolute lg:block left-10 top-0 w-[1px] border-r-[1px] borderColor"></div>
+      <Collaboration />
+      <Services />
+      <Pricing />
+      <CTA />
+      <Footer />
+      <ScrollProgress />
+      <div className="h-full absolute hidden right-10 top-0 w-[1px] border-r-[1px] borderColor"></div>
+      <div className="hidden h-full absolute left-10 top-0 w-[1px] border-r-[1px] borderColor"></div>
     </main>
   )
 }

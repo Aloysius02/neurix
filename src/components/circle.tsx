@@ -8,8 +8,11 @@ import {
 import {
   cn
 } from "@/lib/utils"
+import {
+  memo
+} from "react"
 
-export default function Circles({
+function Circles({
   className
 }: {
   className?:string
@@ -44,7 +47,7 @@ export default function Circles({
           width: `calc(${width + add}%)`,
           transform: `translate(-50%,-50%)`
         }}
-        className="circle absolute top-[50%] left-[50%] border-[1px] rounded-full borderColor aspect-square">
+        className="circle will-change-transform absolute top-[50%] left-[50%] border-[1px] rounded-full borderColor aspect-square">
 
         {Array.from({
           length
@@ -58,9 +61,6 @@ export default function Circles({
               }}
               className="absolute top-0 left-[50%] w-[15px] md:w-[25px] h-[50%] origin-bottom">
               <div
-                style={ {
-                  //boxShadow: "0 0 50px rgba(61,178,241,0.9)"
-                }}
                 className="w-full aspect-square absolute top-0 -translate-y-1/2 rounded-full gradient"></div>
             </div>
           )
@@ -80,3 +80,6 @@ export default function Circles({
     </div>
   )
 }
+
+
+export default memo(Circles)
